@@ -19,3 +19,4 @@ const manager = new TradeOpskinsManager(options);
 // show your inventory in console or error if something wrong
 manager.getInventory({"app_id": 1}).then(console.log).catch(console.error);
 ```
+For more examples visit this [link](https://github.com/darkwar123/node-trade-opskins-manager/tree/master/examples).
