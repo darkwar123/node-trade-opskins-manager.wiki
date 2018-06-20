@@ -13,7 +13,7 @@ const options = {
   "sharedSecret": 'VMLDSWDJKWUHDLA5D'
 }
 
-const TradeOpskinsManager= require('trade-opskins-manager');
+const TradeOpskinsManager = require('trade-opskins-manager');
 const manager = new TradeOpskinsManager(options );
 
 // show your inventory in console or error if something wrong
