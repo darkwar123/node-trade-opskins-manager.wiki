@@ -16,7 +16,7 @@ offer    | object | Holds offer and item data
 ----steam_id | string | Recipient's SteamID
 ----display_name | string | Recipient's display name
 ----avatar | string | Recipient's avatar image url
---state | int | Offer state code (See available state constants in [OfferState](OfferState))
+--state | int | Offer state code (See available state constants in [OfferState](https://github.com/darkwar123/node-trade-opskins-manager/blob/master/lib/enums/OfferState.js))
 --state_name | string | State's display name
 --time_created | int | Offer creation timestamp
 --time_updated | int | Last update timestamp
