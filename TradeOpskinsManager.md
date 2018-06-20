@@ -1,10 +1,10 @@
 `TradeOpskinsManager` is the root object that `node-trade-opskins-manager` exports. You'll need to instantiate it.
 # Table of Contents
-* [Item](#item)
-* [Offer](#offer)
-* [OfferState](#offerstate)
-* [OpskinsError](#opskinserror)
-* [InternalAppID](#internalappid)
+* [Item](Item)
+* [Offer](Offer)
+* [OfferState](https://github.com/darkwar123/node-trade-opskins-manager/blob/master/lib/enums/OfferState.js)
+* [OpskinsError](https://github.com/darkwar123/node-trade-opskins-manager/blob/master/lib/classes/OpskinsError.js)
+* [InternalAppID](https://github.com/darkwar123/node-trade-opskins-manager/blob/master/lib/enums/InternalAppID.js)
 * [Constructor([options])](#constructoroptions)
   * [Options](#options)
     * [uid](#uid)
