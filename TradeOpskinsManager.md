@@ -25,6 +25,7 @@
   * [getUserInventory](#getuserinventory)
   * [getUserInventoryFromSteamId](#getuserinventoryfromsteamid)
   * [sendOffer](#sendoffer)
+  * [acceptOffer](#acceptoffer)
   * [cancelOffer](#canceloffer)
   * [getTwoFactorCode](#gettwofactorcode)
   * [getAllLowestListPrices](#getalllowestlistprices)
