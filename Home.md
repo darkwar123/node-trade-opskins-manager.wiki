@@ -11,10 +11,10 @@ const options = {
   "cancelTime": 3 * 60 * 1000,
   "apiKey": '67ce5505a1bdcb6cddc3de5216604c', 
   "sharedSecret": 'VMLDSWDJKWUHDLA5D'
-}
+};
 
 const TradeOpskinsManager = require('trade-opskins-manager');
-const manager = new TradeOpskinsManager(options );
+const manager = new TradeOpskinsManager(options);
 
 // show your inventory in console or error if something wrong
 manager.getInventory({"app_id": 1}).then(console.log).catch(console.error);
